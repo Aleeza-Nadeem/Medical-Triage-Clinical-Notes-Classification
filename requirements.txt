@@ -4,3 +4,5 @@ numpy
 scikit-learn
 joblib
 sentence-transformers
+matplotlib
+seaborn
